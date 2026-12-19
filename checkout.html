@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Riley "Duck" Green — Red Light Management</title>
+  <meta name="description" content="Complete membership verification, Bitcoin payment proof upload, and physical card shipping details via Red Light Management." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Checkout | Riley &quot;Duck&quot; Green — Red Light Management" />
+  <meta property="og:description" content="Submit Bitcoin payment proof and card shipping details directly to Red Light Management." />
+  <meta property="og:image" content="assets/hero-photo.jpg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="checkout">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" id="nav-brand">Riley "Duck" Green</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="bookings.html" data-nav="bookings">Bookings</a>
+        <a href="memberships.html" data-nav="memberships">Memberships</a>
+        <a href="checkout.html" data-nav="checkout">Checkout</a>
+        <a href="management.html" data-nav="management">Management</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Verification &amp; Card Dispatch</span>
+        <h1>Membership &amp; Booking Checkout</h1>
+        <p>Complete your details, send payment via Bitcoin (BTC), attach your payment screenshot, and confirm with Red Light Management.</p>
+
+        <!-- 3-Step Verification Timeline -->
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num">1</span>
+            <div>
+              <strong>Send BTC &amp; Note Reference</strong>
+              <p>Copy the official BTC wallet address (and live BTC amount) using your unique Reference ID.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">2</span>
+            <div>
+              <strong>Upload Proof &amp; Shipping Info</strong>
+              <p>Enter your physical card delivery address and attach your payment screenshot below.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">3</span>
+            <div>
+              <strong>Confirm via WhatsApp</strong>
+              <p>Send your pre-filled WhatsApp confirmation so Management verifies &amp; ships faster.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col-layout">
+        <!-- Payment Panel -->
+        <aside class="payment-panel">
+          <h3>Official Bitcoin (BTC) Desk</h3>
+          <p class="payment-note" id="btc-network-note"></p>
+
+          <div class="qr-box">
+            <img id="btc-qr-img" src="assets/btc-qr.png" alt="Bitcoin Payment QR Code" />
+          </div>
+
+          <div class="wallet-box">
+            <label for="btc-address-display">Official BTC Wallet Address</label>
+            <div class="wallet-copy-row">
+              <input type="text" id="btc-address-display" readonly aria-label="Bitcoin Wallet Address" />
+              <button type="button" id="copy-btc-btn" class="btn btn-gold btn-sm">Copy</button>
+            </div>
+            <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
+          </div>
+
+          <div class="selected-summary">
+            <span class="summary-label">Your Reference ID</span>
+            <strong class="ref-code" id="summary-ref-id">RLM-0000</strong>
+
+            <span class="summary-label" style="margin-top: 0.65rem;">Selected Option</span>
+            <strong id="summary-tier-name">None selected</strong>
+            <span class="summary-price" id="summary-tier-price"></span>
+
+            <!-- Live BTC Conversion Estimator -->
+            <div id="btc-estimate-row" class="btc-estimate-row" hidden>
+              <span class="summary-label" style="margin-top: 0.65rem;">Estimated BTC Amount</span>
+              <div class="btc-estimate-flex">
+                <strong id="btc-estimate-value" class="btc-estimate-value">— BTC</strong>
+                <button type="button" id="copy-btc-amount-btn" class="btn btn-gold btn-xs">Copy BTC</button>
+              </div>
+              <small id="btc-rate-note" class="btc-rate-note"></small>
+            </div>
+          </div>
+
+          <div class="notice-card notice-card--forest">
+            <h3>Managed Fulfillment</h3>
+            <p id="checkout-contract-notice"></p>
+          </div>
+        </aside>
+
+        <!-- Application Form & Receipt -->
+        <div>
+          <form
+            id="application-form"
+            name="membership-application"
+            method="POST"
+            enctype="multipart/form-data"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="card-form"
+          >
+            <input type="hidden" name="form-name" value="membership-application" />
+            <input type="hidden" name="referenceId" id="apply-reference-id" value="" />
+            <p class="hidden-field" aria-hidden="true">
+              <label>Leave blank: <input name="bot-field" /></label>
+            </p>
+
+            <h3>1. Tier or Booking Selection</h3>
+            <div class="form-group">
+              <label for="apply-selection">Select Membership Tier or Booking Option *</label>
+              <select id="apply-selection" name="selectedOption" required>
+                <option value="">Choose an option...</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apply-name">Full Name *</label>
+                <input type="text" id="apply-name" name="fullName" required placeholder="Full Legal Name" />
+              </div>
+              <div class="form-group">
+                <label for="apply-email">Email Address *</label>
+                <input type="email" id="apply-email" name="email" required placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="apply-whatsapp">WhatsApp / Phone Number (with country code) *</label>
+              <input type="tel" id="apply-whatsapp" name="phone" required placeholder="+1 555 123 4567" />
+            </div>
+
+            <div id="shipping-section">
+              <h3>2. Physical Card Shipping Address</h3>
+              <p class="shipping-fee-note" id="shipping-fee-note"></p>
+
+              <div class="form-group">
+                <label for="ship-street">Street Address *</label>
+                <input type="text" id="ship-street" name="streetAddress" required placeholder="123 Country Lane, Apt 2" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ship-city">City *</label>
+                  <input type="text" id="ship-city" name="city" required placeholder="City" />
+                </div>
+                <div class="form-group">
+                  <label for="ship-state">State / Province *</label>
+                  <input type="text" id="ship-state" name="stateProvince" required placeholder="State / Province" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ship-country">Country *</label>
+                  <input type="text" id="ship-country" name="country" required placeholder="Country" />
+                </div>
+                <div class="form-group">
+                  <label for="ship-postal">Postal / ZIP Code *</label>
+                  <input type="text" id="ship-postal" name="postalCode" required placeholder="Postal Code" />
+                </div>
+              </div>
+            </div>
+
+            <h3>3. Proof of Bitcoin Payment</h3>
+            <div class="form-group">
+              <label for="payment-screenshot">Upload Payment Screenshot *</label>
+              <input type="file" id="payment-screenshot" name="paymentScreenshot" accept="image/*" required />
+              <small class="field-hint">Accepted formats: JPG, PNG, WEBP. Screenshot must clearly show the BTC amount and destination address.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="payment-txid">Transaction ID / Hash (TXID) (Optional)</label>
+              <input type="text" id="payment-txid" name="txid" placeholder="Paste blockchain TXID or booking reference note" />
+            </div>
+
+            <div class="two-way-actions">
+              <button type="submit" class="btn btn-gold btn-full">Submit Application &amp; Payment Proof</button>
+              <a
+                id="checkout-whatsapp-btn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-full"
+              >
+                Send Payment Screenshot Directly via WhatsApp
+              </a>
+            </div>
+
+            <div id="application-form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <!-- Official Application Receipt Card (Shown after submit) -->
+          <div id="checkout-receipt" class="receipt-card" hidden>
+            <span class="eyebrow">Application Received</span>
+            <h3>Official Verification Receipt</h3>
+            <div class="receipt-ref-box">
+              <span>Reference ID</span>
+              <strong id="receipt-ref-id">RLM-0000</strong>
+            </div>
+            <p id="receipt-summary"></p>
+            <p id="receipt-email-note" class="receipt-subnote"></p>
+            <div class="two-way-actions">
+              <a id="receipt-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-full">
+                Send Screenshot on WhatsApp Now (Recommended)
+              </a>
+              <button type="button" id="receipt-reset-btn" class="btn btn-outline-forest btn-full">
+                Submit Another Application
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" id="footer-brand"></p>
+          <p id="footer-mgmt-line"></p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="bookings.html">Bookings</a>
+          <a href="memberships.html">Memberships</a>
+          <a href="checkout.html">Checkout</a>
+          <a href="management.html">Management Desk</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer" id="footer-disclaimer"></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

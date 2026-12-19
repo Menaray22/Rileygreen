@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riley "Duck" Green | Official Portal — Red Light Management</title>
+  <meta name="description" content="Official portal for Riley 'Duck' Green. Bookings, fan club memberships, and appearances managed exclusively by Red Light Management." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Riley &quot;Duck&quot; Green | Official Portal — Red Light Management" />
+  <meta property="og:description" content="Official bookings, acoustic highlights, and fan membership cards coordinated exclusively by Red Light Management." />
+  <meta property="og:image" content="assets/hero-photo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" id="nav-brand">Riley "Duck" Green</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="bookings.html" data-nav="bookings">Bookings</a>
+        <a href="memberships.html" data-nav="memberships">Memberships</a>
+        <a href="checkout.html" data-nav="checkout">Checkout</a>
+        <a href="management.html" data-nav="management">Management</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: Photo of Riley's Space with Dark Overlay -->
+    <section class="hero-banner">
+      <img id="hero-image" src="assets/hero-photo.jpg" alt="Riley Duck Green Space" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <span class="eyebrow" id="hero-management-badge">Represented by Red Light Management</span>
+        <h1 id="celeb-name">Riley "Duck" Green</h1>
+        <p class="hero-tagline" id="celeb-tagline"></p>
+        <p class="hero-short-bio" id="celeb-short-bio"></p>
+        <div class="hero-actions">
+          <a href="memberships.html" class="btn btn-gold">Explore Fan Memberships</a>
+          <a href="bookings.html" class="btn btn-outline-cream">Book an Appearance</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bio & Management Notice -->
+    <section class="section">
+      <div class="container story-grid">
+        <div class="story-copy">
+          <span class="eyebrow">Biography &amp; Notes</span>
+          <h2>The Story &amp; Homestead</h2>
+          <p id="celeb-full-bio"></p>
+          <a href="bookings.html" class="btn btn-outline-forest btn-sm">Inquire About Live Dates</a>
+        </div>
+
+        <aside class="notice-card" role="note">
+          <h3>Contract Management Notice</h3>
+          <p id="hero-contract-notice"></p>
+          <a href="management.html" class="btn btn-gold btn-sm">Visit Management Desk</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Music & Video Links (Spotify & YouTube) -->
+    <section class="section section-cream-alt">
+      <div class="container">
+        <div class="music-showcase">
+          <div>
+            <span class="eyebrow">Official Streams &amp; Sessions</span>
+            <h2 id="music-title">Listen &amp; Acoustic Sessions</h2>
+            <p id="music-note"></p>
+          </div>
+          <div class="music-links">
+            <a id="spotify-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Listen on Spotify</a>
+            <a id="youtube-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-forest">Watch on YouTube</a>
+          </div>
+        </div>
+        <div id="music-embeds" class="music-embeds"></div>
+      </div>
+    </section>
+
+    <!-- Upcoming Tour & Appearance Dates -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">On the Road</span>
+          <h2>Upcoming Dates &amp; Appearances</h2>
+          <p>Membership holders receive priority tour concert passes and meet-and-greet invitations coordinated by Red Light Management.</p>
+        </div>
+        <div class="tour-list" id="tour-list"></div>
+      </div>
+    </section>
+
+    <!-- Gallery Highlights -->
+    <section class="section section-cream-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Stages &amp; Gatherings</span>
+          <h2>Moments &amp; Spaces</h2>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" id="footer-brand"></p>
+          <p id="footer-mgmt-line"></p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="bookings.html">Bookings</a>
+          <a href="memberships.html">Memberships</a>
+          <a href="checkout.html">Checkout</a>
+          <a href="management.html">Management Desk</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer" id="footer-disclaimer"></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

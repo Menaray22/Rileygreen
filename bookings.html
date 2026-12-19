@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookings | Riley "Duck" Green — Red Light Management</title>
+  <meta name="description" content="Submit official event, festival, and private appearance booking requests for Riley 'Duck' Green via Red Light Management." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bookings | Riley &quot;Duck&quot; Green — Red Light Management" />
+  <meta property="og:description" content="Request concerts, festivals, private acoustic gatherings, and appearances through Red Light Management." />
+  <meta property="og:image" content="assets/hero-photo.jpg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="bookings">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" id="nav-brand">Riley "Duck" Green</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="bookings.html" data-nav="bookings">Bookings</a>
+        <a href="memberships.html" data-nav="memberships">Memberships</a>
+        <a href="checkout.html" data-nav="checkout">Checkout</a>
+        <a href="management.html" data-nav="management">Management</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Official Appearances &amp; Tour Dates</span>
+        <h1>Event &amp; Appearance Bookings</h1>
+        <p id="booking-instructions"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col-layout">
+        <aside class="cream-panel">
+          <h3>Booking &amp; Deposit Protocol</h3>
+          <ul class="protocol-list">
+            <li>All routing, contracts, and fees are negotiated exclusively through <strong id="booking-mgmt-name">Red Light Management</strong>.</li>
+            <li>Submit your proposed date and venue details using the form, or proceed to the Checkout Desk to place a contracted Bitcoin (BTC) booking deposit.</li>
+            <li>Direct correspondence is available via Official Management Email or WhatsApp below.</li>
+          </ul>
+
+          <div class="stacked-actions">
+            <a id="booking-email-link" href="#" class="btn btn-outline-forest btn-sm">Email Red Light Management</a>
+            <a id="booking-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">WhatsApp Management (+1 343-296-9320)</a>
+            <a href="checkout.html?option=event-booking" class="btn btn-gold btn-sm">Pay Booking Deposit (BTC)</a>
+          </div>
+        </aside>
+
+        <div>
+          <form
+            id="booking-form"
+            name="event-booking"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="card-form"
+          >
+            <input type="hidden" name="form-name" value="event-booking" />
+            <p class="hidden-field" aria-hidden="true">
+              <label>Leave blank: <input name="bot-field" /></label>
+            </p>
+
+            <h3>Submit Event Inquiry</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-client-name">Your Name / Organization *</label>
+                <input type="text" id="booking-client-name" name="clientName" required placeholder="Full Name or Talent Buyer" />
+              </div>
+              <div class="form-group">
+                <label for="booking-client-email">Email Address *</label>
+                <input type="email" id="booking-client-email" name="clientEmail" required placeholder="you@company.com" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-client-phone">WhatsApp / Phone Number *</label>
+                <input type="tel" id="booking-client-phone" name="clientPhone" required placeholder="+1 555 000 0000" />
+              </div>
+              <div class="form-group">
+                <label for="booking-event-type">Event Type *</label>
+                <select id="booking-event-type" name="eventType" required>
+                  <option value="">Select event type...</option>
+                  <option value="Country Festival / Amphitheater">Country Festival / Amphitheater</option>
+                  <option value="Headline Concert / Arena">Headline Concert / Arena</option>
+                  <option value="Private Acoustic Gathering">Private Acoustic Gathering</option>
+                  <option value="Charity Benefit / Gala">Charity Benefit / Gala</option>
+                  <option value="Brand / Outdoor Partnership">Brand / Outdoor Partnership</option>
+                  <option value="Other Appearance">Other Appearance</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-date">Proposed Date *</label>
+                <input type="date" id="booking-date" name="eventDate" required />
+              </div>
+              <div class="form-group">
+                <label for="booking-location">City &amp; Country *</label>
+                <input type="text" id="booking-location" name="eventLocation" required placeholder="e.g., Nashville, TN, USA" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="booking-budget">Estimated Budget / Offer (USD)</label>
+              <input type="text" id="booking-budget" name="estimatedBudget" placeholder="e.g., $25,000" />
+            </div>
+
+            <div class="form-group">
+              <label for="booking-details">Venue &amp; Event Details *</label>
+              <textarea id="booking-details" name="eventDetails" rows="4" required placeholder="Share venue capacity, acoustic/full-band setup, travel notes, and event timeline..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">Send Inquiry to Red Light Management</button>
+            <div id="booking-form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <!-- Booking Confirmation Receipt -->
+          <div id="booking-receipt" class="receipt-card" hidden>
+            <span class="eyebrow">Booking Inquiry Logged</span>
+            <h3>Thank You — Request Sent to Management</h3>
+            <p id="booking-receipt-summary"></p>
+            <div class="two-way-actions">
+              <a id="booking-receipt-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-full">Follow Up Directly on WhatsApp</a>
+              <button type="button" id="booking-receipt-reset" class="btn btn-outline-forest btn-full">Submit Another Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" id="footer-brand"></p>
+          <p id="footer-mgmt-line"></p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="bookings.html">Bookings</a>
+          <a href="memberships.html">Memberships</a>
+          <a href="checkout.html">Checkout</a>
+          <a href="management.html">Management Desk</a>
+        </nav>
+      </div>
+      <p class="footer-disclaimer" id="footer-disclaimer"></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

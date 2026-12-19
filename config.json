@@ -1,0 +1,156 @@
+{
+  "theme": {
+    "forestDeep": "#1b3022",
+    "forestDark": "#132318",
+    "creamBg": "#f5f0e6",
+    "creamAlt": "#ebe3d3",
+    "creamText": "#f6f1e7",
+    "charcoal": "#262824",
+    "charcoalMuted": "#595b53",
+    "charcoalBlack": "#181917",
+    "antiqueGold": "#b89446",
+    "antiqueGoldHover": "#caa555",
+    "borderCream": "#d6ccb8",
+    "borderForest": "#2c4935"
+  },
+  "celebrity": {
+    "name": "Riley \"Duck\" Green",
+    "tagline": "Country Singer-Songwriter, Outdoorsman & Acoustic Storyteller",
+    "shortBio": "Raised in Jacksonville, Alabama on classic country storytelling, cold mornings in the duck blind, and front-porch acoustic guitars. All live appearances, private bookings, and official fan memberships are coordinated exclusively through Red Light Management.",
+    "fullBio": "Born and raised in Jacksonville, Alabama, Riley \"Duck\" Green grew up steeped in traditional country music, small-town Friday night lights, and time spent hunting and fishing in the Southern outdoors. From his days as a collegiate quarterback at Jacksonville State to charting multi-platinum anthems like \"There Was This Girl,\" \"I Wish Grandpas Never Died,\" \"Different 'Round Here,\" \"Worst Way,\" and his 2026 album \"That's Just Me,\" his music stays rooted in honest stories, weathered timber, and acoustic grit. Because Riley is under an active management contract, all bookings, fan club memberships, physical card deliveries, and private appearance schedules are vetted and handled directly by Red Light Management.",
+    "heroImage": "assets/hero-photo.jpg",
+    "gallery": [
+      {
+        "src": "assets/gallery-1.jpg",
+        "caption": "Acoustic Cabin & Homestead Writing Space"
+      },
+      {
+        "src": "assets/gallery-2.jpg",
+        "caption": "Live Amphitheater & Country Tour Stage"
+      },
+      {
+        "src": "assets/gallery-3.jpg",
+        "caption": "Backstage & Southern Outdoors"
+      }
+    ]
+  },
+  "music": {
+    "sectionTitle": "Listen & Acoustic Sessions",
+    "featuredTrackNote": "Stream Riley \"Duck\" Green's top tracks, studio albums, and official acoustic performances directly on Spotify and YouTube.",
+    "spotifyUrl": "https://open.spotify.com/artist/2QMsj4XJ7ne2hojxt6v5eb",
+    "youtubeUrl": "https://www.youtube.com/@RileyGreenMusic",
+    "spotifyEmbedUrl": "https://open.spotify.com/embed/artist/2QMsj4XJ7ne2hojxt6v5eb?utm_source=generator",
+    "youtubeEmbedUrl": "https://www.youtube.com/embed/3-uy4bQsr_4"
+  },
+  "tourDates": [
+    {
+      "date": "Spring / Summer",
+      "city": "Nashville, TN",
+      "venue": "Acoustic Songwriter Showcase",
+      "status": "VIP Pass Eligible",
+      "actionLabel": "Membership Access",
+      "actionUrl": "memberships.html"
+    },
+    {
+      "date": "Summer Festival Run",
+      "city": "Birmingham, AL",
+      "venue": "Regional Amphitheater Date",
+      "status": "Tour Concert Pass",
+      "actionLabel": "Membership Access",
+      "actionUrl": "memberships.html"
+    },
+    {
+      "date": "Private / Corporate",
+      "city": "North America & International",
+      "venue": "Custom Acoustic & Full-Band Bookings",
+      "status": "Open for Proposals",
+      "actionLabel": "Request Booking",
+      "actionUrl": "bookings.html"
+    }
+  ],
+  "management": {
+    "companyName": "Red Light Management",
+    "email": "reddlightmanagementt@gmail.com",
+    "whatsappNumber": "13432969320",
+    "bookingInstructions": "For festival headlining sets, amphitheater dates, private acoustic evenings, brand partnerships, and VIP appearances with Riley \"Duck\" Green, submit your event inquiry below or proceed to the Checkout Desk to place an agreed Bitcoin (BTC) booking deposit.",
+    "contractDisclaimer": "Official Notice: Riley \"Duck\" Green is under an exclusive management contract with Red Light Management and does not handle direct payments, scheduling, or card fulfillment personally. All bookings, fan membership verifications, physical card shipping, and event logistics are managed exclusively by the Official Management Desk.",
+    "antiImpersonationNote": "Security Advisory: Red Light Management never asks for gift cards, personal bank transfers outside contracted invoices, or unverified direct-message payments. Verify that all emails come from reddlightmanagementt@gmail.com and WhatsApp messages use +1 343-296-9320.",
+    "shippingNotice": "Physical fan membership cards are dispatched via tracked courier from the Red Light Management fulfillment desk. Additional shipping fees may apply depending on your city, province/state, or country.",
+    "googleSheetsWebhook": ""
+  },
+  "payments": {
+    "currencyLabel": "Bitcoin (BTC)",
+    "btcAddress": "bc1qpwzdhguder3pkxxqypzr8hckfdzmg0a6wy4zza",
+    "btcQrImage": "assets/btc-qr.png",
+    "networkNote": "Send only Bitcoin (BTC) on the Bitcoin Mainnet to the official Red Light Management wallet address above. After sending, upload your payment screenshot and optional TXID below, then send confirmation via WhatsApp with your Reference ID."
+  },
+  "bookingOption": {
+    "id": "event-booking",
+    "label": "Event / Appearance Booking (Custom Quote or Deposit)",
+    "depositNote": "Enter your event reference or agreed booking deposit note in the TXID / Reference field."
+  },
+  "membershipTiers": [
+    {
+      "id": "ordinary",
+      "name": "Ordinary",
+      "price": 1000,
+      "priceFormatted": "$1,000",
+      "badge": "Duck Blind Circle",
+      "cardImage": "assets/card-ordinary.png",
+      "includesPrevious": "",
+      "perks": [
+        "Physical fan membership card shipped (shipping fee may apply based on location)",
+        "Direct text access to Riley \"Duck\" Green",
+        "Post-payment video call with Riley \"Duck\" Green",
+        "Tour concert pass when visiting the fan's country",
+        "Invitation pass to visit and meet Riley \"Duck\" Green",
+        "Chance to meet and take pictures outside the hotel during appearances"
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "price": 2500,
+      "priceFormatted": "$2,500",
+      "badge": "Front Porch Patron",
+      "cardImage": "assets/card-regular.png",
+      "includesPrevious": "Includes everything in Ordinary, plus:",
+      "perks": [
+        "Priority early-entry venue access & pre-show acoustic soundcheck invite",
+        "Autographed limited-edition vinyl & official tour merchandise bundle"
+      ]
+    },
+    {
+      "id": "vip",
+      "name": "VIP",
+      "price": 5000,
+      "priceFormatted": "$5,000",
+      "badge": "Homestead All-Access",
+      "cardImage": "assets/card-vip.png",
+      "includesPrevious": "Includes everything in Regular & Ordinary, plus:",
+      "perks": [
+        "Private banquet with Riley \"Duck\" Green (3 times per year)",
+        "Free yacht cruise (1 time per year)",
+        "Invitation with family (max 4 people) for a 7-day stay at the celebrity's residence with full care"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does Red Light Management handle all payments and scheduling?",
+      "answer": "Riley \"Duck\" Green is under an exclusive management contract. To protect fans, venues, and the artist's tour calendar, every membership verification, physical card shipment, video call, and event booking is coordinated strictly through the Official Management Desk."
+    },
+    {
+      "question": "How long does physical membership card shipping take?",
+      "answer": "Once your Bitcoin transaction is verified by Management, your personalized card is prepared and dispatched via tracked courier. Delivery timelines depend on your country, and Management will confirm any location-based courier fee before dispatch."
+    },
+    {
+      "question": "How does payment verification work with my Reference ID?",
+      "answer": "The Checkout Desk generates a unique Reference ID (e.g., RLM-4821) automatically. After submitting your form and payment screenshot, click the WhatsApp button so Management can immediately match your screenshot to your application."
+    },
+    {
+      "question": "How are video calls, tour passes, banquets, and the 7-day stay scheduled?",
+      "answer": "Immediately after verification, a Red Light Management coordinator contacts you via your submitted WhatsApp and email to schedule your post-payment video call and issue calendar dates for tour passes, private banquets, yacht cruises, or family residence visits."
+    }
+  ]
+}
